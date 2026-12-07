@@ -1,5 +1,9 @@
 @import "./palette.css";
 
+* {
+    margin: 10px;
+}
+
 body {
     background: linear-gradient(to bottom, var(--background-col), var(--background-col-bottom));
     background-attachment: fixed;

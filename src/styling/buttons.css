@@ -23,6 +23,7 @@ button:hover {
     border-radius: 25px;
 
     transform: scale(1.05);
+    cursor: pointer;
 }
 
 button:active {
