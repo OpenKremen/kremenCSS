@@ -4,7 +4,10 @@
     font-family: 'Montserrat', sans-serif;
 }
 
-.heading{
-    font-family: 'Montserrat', sans-serif;
+.heading {
     font-weight: 900;
+}
+
+.italic {
+    font-style: italic;
 }

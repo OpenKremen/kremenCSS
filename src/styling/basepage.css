@@ -4,9 +4,37 @@
     margin: 10px;
 }
 
+header {
+    background: var(--header-col);
+    backdrop-filter: blur(25px);
+
+    width: 100%;
+
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+
+    position: fixed;
+
+    margin: 0;
+
+    top: 0;
+    left: 0;
+
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 12px;
+
+    z-index: 590;
+}
+
 body {
     background: linear-gradient(to bottom, var(--background-col), var(--background-col-bottom));
     background-attachment: fixed;
+
     height: 100vh;
+
     color: var(--text-col);
+
+    align-content: center;
 }

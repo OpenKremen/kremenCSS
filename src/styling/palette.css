@@ -1,10 +1,12 @@
 :root {
-    --text-col: #172944;
-    --background-col: #f0f8ff;
-    --background-col-bottom: #cdf0ff;
+    --text-col: #102442;
+    --background-col: #F4F8FB;
+    --background-col-bottom: #CEE4FB;
 
-    --active: #2295da;
-    --recommended: #22da7e;
-    --idcreally: #efe606;
-    --danger: #d71859;
+    --header-col: rgba(244, 248, 251, 0.75);
+
+    --active: #3387DB;
+    --recommended: #1AB75B;
+    --idcreally: #FFC857;
+    --danger: #FF9000;
 }
