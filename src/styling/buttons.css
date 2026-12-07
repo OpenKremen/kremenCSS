@@ -1,0 +1,75 @@
+@import "./palette.css";
+
+button {
+    background-color: var(--background-col-bottom);
+    color: var(--text-col);
+
+    width: 10%;
+    height: 6%;
+
+    font-size: clamp(7.5px, 1vw, 48px);
+
+    transform: scale(1);
+    transition: color 0.5s ease, background-color 0.5s ease, transform 0.5s ease, border-radius 0.5s ease;
+
+    border: none;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: var(--active);
+    color: #FFFFFF;
+
+    border-radius: 25px;
+
+    transform: scale(1.05);
+}
+
+button:active {
+    background-color: var(--text-col);
+    color: #FFFFFF;
+
+    border-radius: 17px;
+
+    transform: scale(0.90);
+}
+
+.recommend {
+    outline: solid;
+    outline-color: var(--recommended);
+    outline-width: 5px;
+}
+
+.recommend:hover {
+    background-color: var(--recommended);
+    outline: none;
+}
+
+.recommend:active {
+    background-color: var(--text-col);
+    color: #FFFFFF;
+
+    border-radius: 17px;
+
+    transform: scale(0.90);
+}
+
+.danger {
+    outline: solid;
+    outline-color: var(--danger);
+    outline-width: 5px;
+}
+
+.danger:hover {
+    background-color: var(--danger);
+    outline: none;
+}
+
+.danger:active {
+    background-color: var(--text-col);
+    color: #FFFFFF;
+
+    border-radius: 17px;
+
+    transform: scale(0.90);
+}

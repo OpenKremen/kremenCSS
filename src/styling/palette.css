@@ -1,0 +1,10 @@
+:root {
+    --text-col: #172944;
+    --background-col: #f0f8ff;
+    --background-col-bottom: #cdf0ff;
+
+    --active: #2295da;
+    --recommended: #22da7e;
+    --idcreally: #efe606;
+    --danger: #d71859;
+}
