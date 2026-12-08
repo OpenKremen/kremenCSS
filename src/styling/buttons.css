@@ -18,7 +18,8 @@ button {
     flex-shrink: 0;
 }
 
-button:hover {
+button:hover,
+.leftpanel:hover > button:hover {
     background-color: var(--active);
     color: #FFFFFF;
 
@@ -28,7 +29,8 @@ button:hover {
     cursor: pointer;
 }
 
-button:active {
+button:active,
+.leftpanel:hover > button:active {
     background-color: var(--text-col);
     color: #FFFFFF;
 
