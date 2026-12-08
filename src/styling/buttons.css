@@ -37,6 +37,10 @@ button:active {
     transform: scale(0.90);
 }
 
+.compact {
+    height: 3vh;
+}
+
 .flat {
     background-color: rgba(0, 0, 0, 0);
 }
