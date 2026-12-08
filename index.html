@@ -20,7 +20,7 @@
     <span>Ви можете використовувати цей файл стилів як завгодно, але з дотриманням ліцензії <a href="./LICENSE" class="italic">BSD 3-Clause</a>.</span>
 
     <br />
-    <button>Звичайна кнопка.</button>
+    <button onclick="document.getElementById('alertus').classList.toggle('hidden')">Звичайна кнопка.</button>
     <br />
     <button class="recommend">Рекомендація для вас.</button>
     <br />
@@ -57,5 +57,13 @@
         OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
         OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
     </textarea>
+
+    <div class="alert hidden" id="alertus">
+        <h1>Тестове вікно.</h1>
+        <div style="display: flex; gap: 12px;">
+            <button onclick="document.getElementById('alertus').classList.toggle('hidden')">Кнопочка вікна 1.</button>
+            <button class="recommend">Кнопочка вікна 2.</button>
+        </div>
+    </div>
 </body>
 </html>
