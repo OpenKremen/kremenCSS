@@ -8,13 +8,15 @@
 </head>
 <body>
     <header>
-        <h1 class="spoiler">OpenKremen</h1>
-        <span class="spoiler">kremenCSS</span>
+        <h1>Тестовий хедер</h1>
         <button>Головна</button>
+        <button class="recommend">Рекомендації</button>
+        <button class="danger" onclick="document.getElementById('boo').classList.toggle('hidden')">Бу!</button>
     </header>
     <h1 class="heading">Привіт!</h1>
     <p>
         Це майданчик для тестування та перегляду можливостей <span class="spoiler">kremenCSS</span>. Це файл стилів для розробки гарних, приємних веб-застосунків та сайтів.
+        Але цей файл стилів призначений лише для розробки під десктопи, або великі екрани. Тобто, на телефоні гарного дизайну можете не чекати.
     </p>
     <br />
     <span>Ви можете використовувати цей файл стилів як завгодно, але з дотриманням ліцензії <a href="./LICENSE" class="italic">BSD 3-Clause</a>.</span>
@@ -64,6 +66,23 @@
             <button onclick="document.getElementById('alertus').classList.toggle('hidden')">Кнопочка вікна 1.</button>
             <button class="recommend">Кнопочка вікна 2.</button>
         </div>
+    </div>
+
+    <div class="alert hidden" id="boo">
+        <h1>Бу!</h1>
+        <p>
+            Я страшне вікно!
+        </p>
+        <div style="display: flex; gap: 12px;">
+            <button onclick="document.getElementById('boo').classList.toggle('hidden')">Це не страшно...</button>
+            <button class="recommend" onclick="document.getElementById('boo').classList.toggle('hidden')">О ні!</button>
+        </div>
+    </div>
+
+    <div class="leftpanel">
+        <h1>OpenKremen</h1>
+        <hr />
+        <button class="recommend" onclick="document.location.href = './index.html'">kremenCSS</button>
     </div>
 </body>
 </html>
