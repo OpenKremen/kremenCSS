@@ -21,7 +21,7 @@ button {
 button:hover,
 .leftpanel:hover > button:hover {
     background-color: var(--active);
-    color: #FFFFFF;
+    color: var(--white);
 
     border-radius: 25px;
 
@@ -32,7 +32,7 @@ button:hover,
 button:active,
 .leftpanel:hover > button:active {
     background-color: var(--text-col);
-    color: #FFFFFF;
+    color: var(--background-col);
 
     border-radius: 17px;
 
@@ -49,7 +49,7 @@ button:active,
 
 .flat:hover {
     background-color: var(--active);
-    color: #FFFFFF;
+    color: var(--white);
 
     border-radius: 25px;
 
@@ -59,7 +59,7 @@ button:active,
 
 .flat:active {
     background-color: var(--text-col);
-    color: #FFFFFF;
+    color: var(--background-col);
 
     border-radius: 17px;
 
@@ -79,7 +79,7 @@ button:active,
 
 .recommend:active {
     background-color: var(--text-col);
-    color: #FFFFFF;
+    color: var(--background-col);
 
     border-radius: 17px;
 
@@ -99,9 +99,22 @@ button:active,
 
 .danger:active {
     background-color: var(--text-col);
-    color: #FFFFFF;
+    color: var(--background-col);
 
     border-radius: 17px;
 
     transform: scale(0.90);
+}
+
+@media (max-width: 412px) {
+    button {
+        width: 30vw;
+        height: 5vh;
+
+        font-size: clamp(12px, 0.75vw, 38px);
+    }
+
+    .compact {
+        height: 2.5vh;
+    }
 }

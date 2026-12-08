@@ -28,3 +28,13 @@
 .alert.hidden {
     transform: translate(0, 50%) scale(0);
 }
+
+@media (max-width: 412px) {
+    .alert {
+        width: 75vw;
+        height: 50vh;
+
+        left: 10vw;
+        transform: translate(0, 20vh) scale(1);
+    }
+}
