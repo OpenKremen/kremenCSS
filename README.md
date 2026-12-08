@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="./logos/kremencss-text.png" width="560">
+    <img src="./logos/kremencss-text.png" width="555">
     <br />
     <span>Відкритий для кожного файл стилізації.</span>
 </div>
