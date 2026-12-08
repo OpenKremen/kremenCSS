@@ -11,3 +11,12 @@
 .italic {
     font-style: italic;
 }
+
+.spoiler {
+    filter: blur(10px);
+    transition: filter 0.25s ease;
+}
+
+.spoiler:hover {
+    filter: blur(0px);
+}

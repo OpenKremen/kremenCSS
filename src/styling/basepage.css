@@ -38,3 +38,15 @@ body {
 
     align-content: center;
 }
+
+.titlebar {
+    top: 0;
+    left: 0;
+
+    background: var(--header-col);
+    backdrop-filter: blur(25px);
+
+    width: 100%;
+
+    z-index: 1000;
+}
