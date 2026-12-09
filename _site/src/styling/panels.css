@@ -1,0 +1,62 @@
+/* kremenCSS (panels) 26.12 */
+/* 2026, OpenKremen */
+
+@import "./palette.css";
+
+.leftpanel {
+    background: var(--header-col);
+    backdrop-filter: blur(25px);
+    
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+
+    width: 1vw;
+    height: 100vh;
+
+    margin: 0;
+    /* height: 45%; */
+
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    gap: 6px;
+
+    z-index: 750;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: scale(1);
+
+    font-size: 0%;
+
+    transition: transform 0.25s ease, width 0.25s ease, font-size 0.5s ease;
+}
+
+.leftpanel > * {
+    transform: scale(0);
+}
+
+.leftpanel:hover {
+    width: 15vw;
+    font-size: 50%;
+}
+
+.leftpanel:hover > * {
+    transform: scale(1);
+}
+
+.leftpanel.hidden {
+    transform: scale(0);
+}
+
+@media (max-width: 1229px) {
+    .leftpanel {
+        display: grid;
+        gap: 3vh;
+    }
+
+    .leftpanel:hover {
+        width: 50vw;
+    }
+}
