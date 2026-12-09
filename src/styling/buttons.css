@@ -106,7 +106,7 @@ button:active,
     transform: scale(0.90);
 }
 
-@media (max-width: 412px) {
+@media (max-width: 585px) {
     button {
         width: 30vw;
         height: 5vh;
@@ -116,5 +116,14 @@ button:active,
 
     .compact {
         height: 2.5vh;
+    }
+}
+
+@media (max-width: 950px) {
+    button {
+        width: 20vw;
+        height: 5vh;
+
+        font-size: clamp(10px, 0.75vw, 38px);
     }
 }

@@ -29,12 +29,12 @@
     transform: translate(0, 50%) scale(0);
 }
 
-@media (max-width: 412px) {
+@media (max-width: 950px) {
     .alert {
         width: 75vw;
-        height: 50vh;
+        height: 30vh;
 
         left: 10vw;
-        transform: translate(0, 20vh) scale(1);
+        transform: translate(0, 30vh) scale(1);
     }
 }
