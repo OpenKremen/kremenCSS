@@ -2,3 +2,5 @@ vendor/*
 vendor/
 .bundle/*
 .bundle/
+_site/*
+_site/
