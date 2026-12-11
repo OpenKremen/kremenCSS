@@ -1,0 +1,57 @@
+/* kremenCSS (тема Trolleybus) 26.12 */
+/* 2026, OpenKremen */
+
+/* #836d4f */
+
+:root:has(body.themeTrolleybus) {
+    --text-col: #F4F8FB;
+    --background-col: #893A5B;
+    --background-col-bottom: #C63E89;
+
+    --header-col: rgba(137, 58, 91, 0.75);
+
+    --white: #F4F8FB;
+
+    --active: #FF9000;
+    --recommended: #3387DB;
+    --idcreally: #FFC857;
+    --danger: #D81159;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:has(body.themeTrolleybus) {
+        --text-col: #F4F8FB;
+        --background-col: #893A5B;
+        --background-col-bottom: #C63E89;
+
+        --header-col: rgba(137, 58, 91, 0.75);
+
+        --white: #F4F8FB;
+
+        --active: #FF9000;
+        --recommended: #3387DB;
+        --idcreally: #FFC857;
+        --danger: #D81159;
+    }
+}
+
+body.themeTrolleybus {
+    background-image: url('./bg3.jpg') !important;
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+body.themeTrolleybus::before {
+    content: "";
+    z-index: -1;
+
+    position: fixed;
+    backdrop-filter: blur(25px) brightness(0.75);
+
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+}
