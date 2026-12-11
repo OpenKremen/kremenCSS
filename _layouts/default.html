@@ -4,16 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/OpenKremen/kremenCSS@main/src/kremen.css"> -->
-    <link rel="stylesheet" href="https://openkremen.github.io/kremenCSS/src/kremen.css">
-    <!-- <link rel="stylesheet" href="{{ '../src/kremen.css' | relative_url }}"> -->
+    <!-- <link rel="stylesheet" href="https://openkremen.github.io/kremenCSS/src/kremen.css"> -->
+    <link rel="stylesheet" href="{{ '/src/kremen.css' | relative_url }}">
     <title>{{ page.title }}</title>
 </head>
-<body>
+<body class="themeBank">
     <header>
         <h1>{{ page.title }}</h1>
-        <button>Головна</button>
+        <button class="heading">Головна</button>
         <button class="recommend">Рекомендація</button>
-        <button class="danger">Буу!!!</button>
+        <button class="danger heading">Буу!!!</button>
     </header>
     <div class="leftpanel" style="z-index: 790;">
         <h1>OpenKremen</h1>
@@ -30,7 +30,7 @@
     <div class="alert hidden" id="aboutwindow">
         <h1 class="heading">Про {{ page.title }}</h1>
         <span>Тестуйте kremenCSS.</span>
-        <span>Версія: <span class="heading">26.12</span></span>
+        <span>Версія: <span class="heading">26.12 (main)</span></span>
         <div style="display: flex;">
             <button onclick="document.getElementById('aboutwindow').classList.toggle('hidden'); document.location.href = 'https://github.com/OpenKremen/kremenCSS';" class="recommend">Репозиторій</button>
             <button onclick="document.getElementById('aboutwindow').classList.toggle('hidden');" class="danger">Закрити</button>

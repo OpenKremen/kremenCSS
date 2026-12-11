@@ -50,3 +50,7 @@ input:active {
 
     border-radius: 10px;
 }
+
+code > * {
+    margin: 0;
+}

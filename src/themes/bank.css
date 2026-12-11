@@ -1,0 +1,59 @@
+/* kremenCSS (тема Bank) 26.12 */
+/* 2026, OpenKremen */
+
+@import "../styling/palette.css";
+
+/* #836d4f */
+
+:root {
+    --text-col: #F4F8FB;
+    --background-col: #463A2C;
+    --background-col-bottom: #846E4F;
+
+    --header-col: rgba(124, 103, 71, 0.75);
+
+    --white: #F4F8FB;
+
+    --active: #1AB75B;
+    --recommended: #FFC857;
+    --idcreally: #AE00CE;
+    --danger: #D81159;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --text-col: #F4F8FB;
+        --background-col: #463A2C;
+        --background-col-bottom: #846E4F;
+
+        --header-col: rgba(124, 103, 71, 0.75);
+
+        --white: #F4F8FB;
+
+        --active: #1AB75B;
+        --recommended: #FFC857;
+        --idcreally: #AE00CE;
+        --danger: #D81159;
+    }
+}
+
+body.themeBank {
+    background-image: url('./bg1.jpg') !important;
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+body.themeBank::before {
+    content: "";
+    z-index: -1;
+
+    position: fixed;
+    backdrop-filter: blur(25px) brightness(0.75);
+
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+}

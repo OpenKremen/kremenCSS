@@ -22,7 +22,8 @@ button {
 }
 
 button:hover,
-.leftpanel:hover > button:hover {
+.leftpanel:hover > button:hover,
+.rightpanel:hover > button:hover {
     background-color: var(--active);
     color: var(--white);
 
@@ -33,9 +34,33 @@ button:hover,
 }
 
 button:active,
-.leftpanel:hover > button:active {
+.leftpanel:hover > button:active,
+.rightpanel:hover > button:active {
     background-color: var(--text-col);
     color: var(--background-col);
+
+    border-radius: 17px;
+
+    transform: scale(0.90);
+}
+
+button[accent]:hover,
+.leftpanel:hover > button[accent]:hover,
+.rightpanel:hover > button[accent]:hover {
+    background-color: AccentColor;
+    color: AccentColorText;
+
+    border-radius: 25px;
+
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+button[accent]:active,
+.leftpanel:hover > button[accent]:active,
+.rightpanel:hover > button[accent]:active {
+    background-color: AccentColorText;
+    color: AccentColor;
 
     border-radius: 17px;
 
@@ -76,13 +101,15 @@ button:active,
 }
 
 .recommend:hover,
-.leftpanel:hover > .recommend:hover {
+.leftpanel:hover > .recommend:hover,
+.rightpanel:hover > .recommend:hover {
     background-color: var(--recommended);
     outline: none;
 }
 
 .recommend:active,
-.leftpanel:hover > .recommend:active {
+.leftpanel:hover > .recommend:active,
+.rightpanel:hover > .recommend:active {
     background-color: var(--text-col);
     color: var(--background-col);
 
@@ -98,13 +125,15 @@ button:active,
 }
 
 .danger:hover,
-.leftpanel:hover > .danger:hover{
+.leftpanel:hover > .danger:hover,
+.rightpanel:hover > .danger:hover {
     background-color: var(--danger);
     outline: none;
 }
 
 .danger:active,
-.leftpanel:hover > .danger:active {
+.leftpanel:hover > .danger:active,
+.rightpanel:hover > .danger:active {
     background-color: var(--text-col);
     color: var(--background-col);
 

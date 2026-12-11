@@ -10,6 +10,9 @@
     border-top-right-radius: 25px;
     border-bottom-right-radius: 25px;
 
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+
     width: 1vw;
     height: 100vh;
 
@@ -50,6 +53,56 @@
     transform: scale(0);
 }
 
+.rightpanel {
+    background: var(--header-col);
+    backdrop-filter: blur(25px);
+
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+
+    width: 1vw;
+    height: 100vh;
+
+    margin: 0;
+    /* height: 45%; */
+
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    gap: 6px;
+
+    z-index: 750;
+
+    position: fixed;
+    top: 0;
+    right: 0;
+    transform: scale(1);
+
+    font-size: 0%;
+
+    transition: transform 0.25s ease, width 0.25s ease, font-size 0.5s ease;
+}
+
+.rightpanel > * {
+    transform: scale(0);
+}
+
+.rightpanel:hover {
+    width: 15vw;
+    font-size: 50%;
+}
+
+.rightpanel:hover > * {
+    transform: scale(1);
+}
+
+.rightpanel.hidden {
+    transform: scale(0);
+}
+
 @media (max-width: 1229px) {
     .leftpanel {
         display: grid;
@@ -57,6 +110,15 @@
     }
 
     .leftpanel:hover {
+        width: 50vw;
+    }
+
+    .rightpanel {
+        display: grid;
+        gap: 3vh;
+    }
+
+    .rightpanel:hover {
         width: 50vw;
     }
 }

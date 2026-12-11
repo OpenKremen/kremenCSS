@@ -7,3 +7,7 @@
 @import "./styling/buttons.css";
 @import "./styling/alerts.css";
 @import "./styling/panels.css";
+@import "./styling/code.css";
+
+@import "./themes/bank.css";
+@import "./themes/cinema.css";
