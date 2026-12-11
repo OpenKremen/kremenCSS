@@ -3,7 +3,7 @@
 
 /* #836d4f */
 
-:root {
+:root:has(body.themeCinema) {
     --text-col: #F4F8FB;
     --background-col: #14343C;
     --background-col-bottom: #2D686F;
@@ -19,7 +19,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-    :root {
+    :root:has(body.themeCinema) {
         --text-col: #F4F8FB;
         --background-col: #14343C;
         --background-col-bottom: #2D686F;

@@ -3,7 +3,7 @@
 
 /* #836d4f */
 
-:root {
+:root:has(body.themeBank) {
     --text-col: #F4F8FB;
     --background-col: #463A2C;
     --background-col-bottom: #846E4F;
@@ -19,7 +19,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-    :root {
+    :root:has(body.themeBank) {
         --text-col: #F4F8FB;
         --background-col: #463A2C;
         --background-col-bottom: #846E4F;
