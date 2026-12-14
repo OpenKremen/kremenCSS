@@ -1,0 +1,57 @@
+/* kremenCSS (тема Shkola 24) 26.12 */
+/* 2026, OpenKremen */
+
+/* #836d4f */
+
+:root:has(body.themeShkola24) {
+    --text-col: #F4F8FB;
+    --background-col: #968A7C;
+    --background-col-bottom: #968A7C;
+
+    --header-col: rgba(136, 119, 95, 0.75);
+
+    --white: #F4F8FB;
+
+    --active: #FFC857;
+    --recommended: #FFC857;
+    --idcreally: #1AB75B;
+    --danger: #D81159;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:has(body.themeShkola24) {
+        --text-col: #F4F8FB;
+        --background-col: #968A7C;
+        --background-col-bottom: #968A7C;
+
+        --header-col: rgba(136, 119, 95, 0.75);
+
+        --white: #F4F8FB;
+
+        --active: #FFC857;
+        --recommended: #FFC857;
+        --idcreally: #1AB75B;
+        --danger: #D81159;
+    }
+}
+
+body.themeShkola24 {
+    background-image: url('./bg5.jpeg') !important;
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+body.themeShkola24::before {
+    content: "";
+    z-index: -1;
+
+    position: fixed;
+    backdrop-filter: blur(25px) brightness(0.75);
+
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+}
