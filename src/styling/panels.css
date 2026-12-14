@@ -110,7 +110,7 @@
     }
 
     .leftpanel:hover {
-        width: 50vw;
+        width: 75vw;
     }
 
     .rightpanel {
@@ -119,6 +119,6 @@
     }
 
     .rightpanel:hover {
-        width: 50vw;
+        width: 75vw;
     }
 }

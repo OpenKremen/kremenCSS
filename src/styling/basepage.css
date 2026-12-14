@@ -3,6 +3,14 @@
 
 @import "./palette.css";
 
+html {
+    scrollbar-width: none;
+}
+
+html::--webkit-scrollbar {
+    display: none;
+}
+
 * {
     margin: 10px;
 }
@@ -58,7 +66,23 @@ body {
 
 @media (max-width: 585px) {
     header {
-        display: none;
+        height: 8vh;
+
+        gap: 0px;
+
+        border-bottom-left-radius: 25px;
+        border-bottom-right-radius: 25px;
+    }
+
+    header > * {
+        transform: scale(0.75);
+    }
+
+    header > button {
+        width: 20%;
+        height: 50%;
+
+        font-size: clamp(8px, 0.75vw, 24px);
     }
 }
 
