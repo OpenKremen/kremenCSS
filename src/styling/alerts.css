@@ -38,6 +38,23 @@ body > *:not(.alert) {
 
 body:has(.alert:not(.hidden)) > *:not(.alert) {
     filter: blur(50px) brightness(0.5);
+    
+    user-select: none;
+    pointer-events: none;
+}
+
+body:has(.alert:not(.hidden))::before {
+    content: "";
+    z-index: -1;
+
+    position: fixed;
+    backdrop-filter: blur(25px) brightness(0.75);
+
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
 }
 
 @media (max-width: 585px) {
