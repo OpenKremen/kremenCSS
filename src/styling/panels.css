@@ -3,7 +3,7 @@
 
 @import "./palette.css";
 
-.leftpanel {
+.leftpanel.leftpanel {
     background: var(--header-col);
     backdrop-filter: blur(25px);
     

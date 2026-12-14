@@ -9,7 +9,7 @@
 
     border-radius: 25px;
 
-    width: 50vw;
+    width: 35vw;
     height: 45vh;
     /* height: 45%; */
 
@@ -18,11 +18,11 @@
     display: grid;
     gap: 12px;
 
-    z-index: 750;
+    z-index: 800;
 
     position: fixed;
     top: 0vh;
-    left: 25vw;
+    left: 32.5vw;
     transform: translate(0, 25vh) scale(1);
 
     transition: transform 0.25s ease;
@@ -32,12 +32,33 @@
     transform: translate(0, 50%) scale(0);
 }
 
-@media (max-width: 950px) {
-    .alert {
-        width: 75vw;
-        height: 30vh;
+body > *:not(.alert) {
+    transition: filter 0.5s ease;
+}
 
-        left: 10vw;
+body:has(.alert:not(.hidden)) > *:not(.alert) {
+    filter: blur(50px) brightness(0.5);
+}
+
+@media (max-width: 585px) {
+    .alert {
+        width: 95vw;
+        height: 50vh !important;
+
+        bottom: 0vh;
+        left: 0vw;
+
+        transform: translate(0, 47.5vh) scale(1);
+        position: fixed;
+    }
+}
+
+@media (min-width: 586px) and (max-width: 950px) {
+    .alert {
+        width: 65vw;
+        height: 45vh;
+
+        left: 15vw;
         transform: translate(0, 30vh) scale(1);
     }
 }
