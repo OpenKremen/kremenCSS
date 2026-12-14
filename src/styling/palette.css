@@ -13,7 +13,7 @@
     --active: #3387DB;
     --recommended: #1AB75B;
     --idcreally: #FFC857;
-    --danger: #FF9000;
+    --danger: #D81159;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -29,6 +29,6 @@
         --active: #3387DB;
         --recommended: #1AB75B;
         --idcreally: #FFC857;
-        --danger: #FF9000;
+        --danger: #D81159;
     }
 }

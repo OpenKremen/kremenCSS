@@ -1,0 +1,57 @@
+/* kremenCSS (тема Trolleybus) 26.12 */
+/* 2026, OpenKremen */
+
+/* #836d4f */
+
+:root:has(body.themeShkola26) {
+    --text-col: #F4F8FB;
+    --background-col: #A2673E;
+    --background-col-bottom: #A2673E;
+
+    --header-col: rgba(93, 46, 31, 0.75);
+
+    --white: #F4F8FB;
+
+    --active: #FF9000;
+    --recommended: #1AB75B;
+    --idcreally: #1AB75B;
+    --danger: #FFC857;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:has(body.themeShkola26) {
+        --text-col: #F4F8FB;
+        --background-col: #A2673E;
+        --background-col-bottom: #A2673E;
+
+        --header-col: rgba(93, 46, 31, 0.75);
+
+        --white: #F4F8FB;
+
+        --active: #FF9000;
+        --recommended: #1AB75B;
+        --idcreally: #1AB75B;
+        --danger: #FFC857;
+    }
+}
+
+body.themeShkola26 {
+    background-image: url('./bg4.jpg') !important;
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+body.themeShkola26::before {
+    content: "";
+    z-index: -1;
+
+    position: fixed;
+    backdrop-filter: blur(25px) brightness(0.75);
+
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+}
