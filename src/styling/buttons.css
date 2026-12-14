@@ -161,6 +161,6 @@ button[accent]:active,
         width: 20vw;
         height: 5vh;
 
-        font-size: clamp(10px, 0.75vw, 38px);
+        font-size: clamp(9px, 0.75vw, 38px);
     }
 }
