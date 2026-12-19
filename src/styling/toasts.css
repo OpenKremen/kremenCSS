@@ -1,0 +1,36 @@
+/* kremenCSS (toasts) 26.12 */
+/* 2026, OpenKremen */
+
+@import "./palette.css";
+
+.toast {
+    background: var(--header-col);
+    backdrop-filter: blur(25px);
+
+    border-radius: 25px;
+
+    width: 11.5vw;
+    height: 6.5vh;
+    /* height: 45%; */
+
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    gap: 12px;
+
+    z-index: 10000;
+
+    font-size: clamp(2px, 0.75vw, 10px);
+    font-weight: 900;
+
+    position: fixed;
+    top: 0vh;
+    left: 43.80vw;
+    transform: translate(0, 90vh) scale(1);
+
+    transition: transform 0.25s ease;
+}
+
+.toast.hidden {
+    transform: translate(0, 500vh) scale(0);
+}

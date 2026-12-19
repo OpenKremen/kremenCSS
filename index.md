@@ -4,7 +4,7 @@ title: "kremenCSS"
 ---
 
 <button>Кнопка 1</button>
-<button class="recommend">Кнопка 2</button>
+<button class="recommend" onclick="document.getElementById('toastmessage').classList.toggle('hidden');">Кнопка 2</button>
 <button class="danger">Кнопка 3</button>
 
 <button accentColor>Кнопка 7</button>
@@ -22,4 +22,8 @@ title: "kremenCSS"
     <button>Кнопка 6</button>
 
     <input type="text" />
+</div>
+
+<div class="toast hidden" id="toastmessage">
+    <span>Це тостове повідомлення.</span>
 </div>
