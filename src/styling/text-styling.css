@@ -7,8 +7,17 @@
     font-family: 'Montserrat', sans-serif;
 }
 
+h1, h2, h3, h4, h5, h6 {
+    user-select: none;
+}
+
+button {
+    user-select: none;
+}
+
 .heading {
     font-weight: 900;
+    user-select: none;
 }
 
 .italic {
@@ -18,6 +27,7 @@
 .spoiler {
     filter: blur(10px);
     transition: filter 0.25s ease;
+    user-select: none;
 }
 
 .spoiler:hover {
